@@ -1,0 +1,2 @@
+Views:
+* Local Spots
