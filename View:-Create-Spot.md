@@ -5,4 +5,9 @@ This view will allow users to create new spots. This view will only be accessibl
 **Actions/Features**
 
 * Create spot
-** Give spot a name
+  * Give spot a name
+  * Brief description (100 characters or less)
+  * Spot radius
+  * Spot type
+* Select manipulate spot on map
+* Change location by inputting address
